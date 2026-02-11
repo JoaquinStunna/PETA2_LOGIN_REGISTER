@@ -1,5 +1,6 @@
 <?php
     session_start();
+    $remarks = "";
 ?>
 
 
@@ -104,4 +105,5 @@
     </center>
 
 </body>
+
 </html>
